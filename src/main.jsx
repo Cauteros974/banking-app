@@ -36,6 +36,14 @@ const api = {
     throw new Error("Invalid credentials");
   },
 
+  login: async (u, p) => {
+    await delay();
+    if (u === "admin@gmail.com" && p === "admin") {
+      return { id: "u1", name: "Admin Admin", email: u };
+    }
+    throw new Error("Invalid credentials");
+  },
+
   fetchBalance: async () => {
     await delay();
     return mockBalance;
